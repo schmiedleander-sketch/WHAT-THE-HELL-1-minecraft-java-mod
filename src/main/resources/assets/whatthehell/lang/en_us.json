@@ -1,0 +1,4 @@
+{
+ "key.whatthehell.consume":"Consume target", "category.whatthehell.consume":"What The Hell",
+ "consume.success":"Consumed target", "consume.failure.permission":"You lack permission to consume here", "consume.failure.cooldown":"Your appetite is recovering", "consume.failure.no_target":"No consumable target in reach", "consume.failure.hardness":"That block is too hard to consume", "consume.failure.protected":"That target is protected", "consume.failure.confirm":"Sneak while consuming this large target to confirm", "consume.failure.resisted":"That target resisted consumption"
+}

@@ -1,0 +1,5 @@
+{
+ "schemaVersion":1, "id":"whatthehell", "version":"${version}", "name":"What The Hell: Consume", "description":"Server-authoritative block, item, and entity consumption.", "environment":"*",
+ "entrypoints":{"main":["com.whatthehell.consume.ConsumeMod"],"client":["com.whatthehell.consume.client.ConsumeClient"]},
+ "depends":{"fabricloader":">=0.16.10","minecraft":"1.21.1","java":">=21","fabric-api":"*"}
+}
